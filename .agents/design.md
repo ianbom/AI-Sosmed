@@ -1,0 +1,1 @@
+Gunakan brand/design-tokens.json, brand/assets/sources.json, brand/LOGO-GUIDELINES.md dan brand/VISUAL-DIRECTION.md. Manrope, logo navigasi asli, satu fokus. Pisahkan warna portofolio. Ikuti brand/MOTION-GUIDELINES.md untuk Reels. Tinjau PNG dan frame MP4 secara visual sebelum menyerahkan.

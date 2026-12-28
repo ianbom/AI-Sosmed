@@ -1,0 +1,51 @@
+{
+  "colors": {
+    "ink": "#090B1A",
+    "blue": "#123BEB",
+    "navy": "#132261",
+    "brand": "#FD6932",
+    "paper": "#FDF6E4",
+    "white": "#FEFEFE",
+    "ice": "#D9F5FF",
+    "cyan": "#70E4FF"
+  },
+  "font": "Plus Jakarta Sans",
+  "display": "Anton",
+  "logo": "logos/LW.png",
+  "social": {
+    "safe": {
+      "feed": [
+        68,
+        74,
+        68,
+        74
+      ],
+      "square": [
+        58,
+        74,
+        58,
+        74
+      ],
+      "story": [
+        250,
+        88,
+        282,
+        76
+      ],
+      "reels": [
+        272,
+        138,
+        344,
+        76
+      ]
+    },
+    "headline": 117,
+    "body": 41,
+    "easing": [
+      0.16,
+      0.88,
+      0.23,
+      1
+    ]
+  }
+}

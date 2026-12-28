@@ -1,0 +1,33 @@
+{
+  "name": "liniweb-marketing",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/run.mjs setup",
+    "brand:audit": "node scripts/run.mjs brand:audit",
+    "brand:validate": "node scripts/run.mjs brand:validate",
+    "preview": "remotion studio src/index.tsx --public-dir=brand",
+    "render:feed": "node scripts/run.mjs render:feed",
+    "render:carousel": "node scripts/run.mjs render:carousel",
+    "render:story": "node scripts/run.mjs render:story",
+    "render:reels": "node scripts/run.mjs render:reels",
+    "render:all": "node scripts/run.mjs render:all",
+    "validate": "node scripts/run.mjs validate",
+    "test": "tsc --noEmit && node --test tests/*.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "typescript": "5.9.3",
+    "zod": "4.6.7"
+  }
+}

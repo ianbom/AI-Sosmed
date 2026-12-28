@@ -1,0 +1,2 @@
+# Huruf
+Manrope variabel 200–800. Hero 60/72 bobot 600 di desktop, 28/36 di ponsel. H2 umum 48/56 bobot 700, isi 16/24 atau 18/28. Rata kiri, kapital kalimat, tracking normal. Instrument Sans 400–700 dan Great Vibes 400 dimuat situs, jangan menetapkan keduanya sebagai font judul tanpa bukti lain. Lisensi OFL disertakan. Usulan sosial Manrope 700–800, judul sekitar 100 px dengan tracking rapat, isi 43 px pada lebar 1080.

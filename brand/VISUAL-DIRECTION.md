@@ -1,0 +1,2 @@
+# Komposisi
+Navigasi mengambang maks. 1200 px, padding desktop 24 dan seluler 16, hero sudut 32 px. Kartu layanan berkelompok tiga kolom, bayangan minimal, ikon sederhana, blok bersih. Hero memakai canvas biru-oranye dan tiga objek metalik bertumpuk. Pada konten sosial pilih poster tipografi, pertanyaan dengan satu objek, atau karya asli dalam bingkai peramban. Sisakan area aman, batasi teks dan ornamen. Foto produk VYREN hanya di ranah pratinjau. Hindari mosaik dasbor dan foto pelanggan fiktif.

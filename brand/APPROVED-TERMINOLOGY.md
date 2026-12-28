@@ -1,0 +1,2 @@
+# Istilah
+Landing Page untuk satu tujuan, Company Profile untuk profil perusahaan, E-Commerce untuk toko online, Custom Website untuk kebutuhan khusus. UI/UX dijelaskan sebagai tampilan dan kemudahan penggunaan. Responsif berarti nyaman dibuka dari HP atau komputer. CTA berarti ajakan. Gunakan “contoh karya” bila hubungan klien belum dikonfirmasi. Harga selalu “mulai dari” disertai keterangan estimasi. Gunakan WhatsApp dan Instagram dengan kapital resmi.

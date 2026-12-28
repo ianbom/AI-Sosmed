@@ -1,0 +1,162 @@
+{
+  "fonts/anton-OFL.txt": {
+    "origin": "font",
+    "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/OFL.txt"
+  },
+  "fonts/anton.ttf": {
+    "origin": "font",
+    "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf"
+  },
+  "fonts/plusjakartasans-OFL.txt": {
+    "origin": "font",
+    "sha256": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/OFL.txt"
+  },
+  "fonts/plusjakartasans.ttf": {
+    "origin": "font",
+    "sha256": "89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/PlusJakartaSans%5Bwght%5D.ttf"
+  },
+  "logos/LW.png": {
+    "box": [
+      179,
+      320,
+      936,
+      766
+    ],
+    "origin": "crop",
+    "parent": "logos/LiniWeb-Transparan.png",
+    "sha256": "0e6baaa56888911f21a0db4e29a875cc84bb6f71993e44cc035dd23bd695e8fc"
+  },
+  "logos/LiniWeb-Asli.png": {
+    "origin": "owner",
+    "original": "new-asset/LiniWeb-Asli.png",
+    "sha256": "a6f514d879110f65a3a017c48b88c78b1205a391d9428a553db62da5ccfe5d78"
+  },
+  "logos/LiniWeb-Transparan.png": {
+    "origin": "owner",
+    "original": "new-asset/LiniWeb-Transparan.png",
+    "sha256": "042ca54b46f5d398fcb4b9b56b3e54c2d3b06c3c68376b0f799a6c2d2af0bab1"
+  },
+  "mascot/LINO-3-Tampak/LINO-01-Depan.png": {
+    "origin": "owner",
+    "original": "new-asset/LINO-3-Tampak/LINO-01-Depan.png",
+    "sha256": "18b9ac700e1ff481998a5bf59ba08abdbd12ed603eba29005cd875b94ab1de2e"
+  },
+  "mascot/LINO-3-Tampak/LINO-02-Samping.png": {
+    "origin": "owner",
+    "original": "new-asset/LINO-3-Tampak/LINO-02-Samping.png",
+    "sha256": "265ae1805a195050a072e6115a45af5921ba8a6f611a1fa056dc53f27fd43efe"
+  },
+  "mascot/LINO-3-Tampak/LINO-03-Belakang.png": {
+    "origin": "owner",
+    "original": "new-asset/LINO-3-Tampak/LINO-03-Belakang.png",
+    "sha256": "16f6faa3fbf80fed6d4cea5b0c8cf53ea679e0c93f31a108949e0a9d08e32b57"
+  },
+  "mascot/Nine-Pose LINO Grid with Magnifier.png": {
+    "origin": "owner",
+    "original": "new-asset/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "c47ce35cabe1f207f9e23dda5e49def31ac5556da7dacb80c718379b94cc6be3"
+  },
+  "mascot/poses/halo.png": {
+    "box": [
+      51,
+      28,
+      390,
+      362
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "2fee3d37641360f8ddad58dcd84095b44f5204d882d2c6383ec81a034cc18723"
+  },
+  "mascot/poses/hati.png": {
+    "box": [
+      881,
+      840,
+      1166,
+      1189
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "ba123f1c6013d241eae8446670210304547ffd12828cefae8af53b8dfa5548ff"
+  },
+  "mascot/poses/kaget.png": {
+    "box": [
+      472,
+      839,
+      767,
+      1176
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "a89499c9f7713bbf2b12eccfa10e97174b5de2e542d0b210978970ffa756e457"
+  },
+  "mascot/poses/kedip.png": {
+    "box": [
+      865,
+      433,
+      1216,
+      766
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "9ef8270716ac2edc09c24f43e605944af53abd8045420b13452ca21e065d223b"
+  },
+  "mascot/poses/kerja.png": {
+    "box": [
+      481,
+      434,
+      767,
+      778
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "97fc7ed2b23574aea6c385b44059bbd398760f3079b53ef46356833f65317c93"
+  },
+  "mascot/poses/periksa.png": {
+    "box": [
+      64,
+      840,
+      377,
+      1193
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "6af8a615507da916e1f76666fc8de8f36b0076a6b06340978de04c55366f047d"
+  },
+  "mascot/poses/pesta.png": {
+    "box": [
+      26,
+      432,
+      389,
+      760
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "13a7629215b246f47844ecd805ece8c5b4f8f51ba83a78bbedd0e8521dfdb8b5"
+  },
+  "mascot/poses/tanya.png": {
+    "box": [
+      881,
+      28,
+      1205,
+      362
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "2fdcfe531038cd6d6f827e684a83c304164525d85fdcd1972292ced1280ef96f"
+  },
+  "mascot/poses/tunjuk.png": {
+    "box": [
+      457,
+      29,
+      806,
+      362
+    ],
+    "origin": "crop",
+    "parent": "mascot/Nine-Pose LINO Grid with Magnifier.png",
+    "sha256": "f0b83c587dede549237af42a678f0929023387b4017a106b31a4b74573222c24"
+  }
+}

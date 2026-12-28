@@ -1,0 +1,2 @@
+# Posisi pasar
+Untuk usaha Indonesia yang mendapat perhatian melalui media sosial, LiniWeb menyediakan website tempat calon pembeli dapat menilai layanan dan memilih langkah berikutnya. Jadikan contoh penggunaan sebagai pembuka percakapan. Tunjukkan halaman asli dan rincian paket di https://www.liniweb.site/id. Untuk layanan custom, tanyakan alur kerja dahulu. Posisi ini usulan, belum diukur lewat riset pelanggan.

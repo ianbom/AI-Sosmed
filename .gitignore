@@ -1,0 +1,10 @@
+node_modules/
+.env*
+!.env.example
+vendor/
+.cache/
+output/
+analytics/*.csv
+*.log
+analytics/*.metrics.json
+archive/

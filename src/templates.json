@@ -1,0 +1,50 @@
+{
+  "feed": [
+    "education",
+    "promotion",
+    "showcase",
+    "solution",
+    "tips",
+    "faq",
+    "comparison",
+    "portfolio",
+    "pricing",
+    "announcement"
+  ],
+  "carousel": [
+    "education",
+    "guide",
+    "solution",
+    "audit",
+    "portfolio",
+    "mistakes",
+    "checklist",
+    "comparison",
+    "narrative",
+    "conversion"
+  ],
+  "story": [
+    "tips",
+    "promotion",
+    "poll",
+    "question",
+    "portfolio",
+    "backstage",
+    "preview",
+    "consultation",
+    "faq",
+    "interactive"
+  ],
+  "reels": [
+    "portfolio",
+    "transformation",
+    "solution",
+    "education",
+    "tips",
+    "demo",
+    "problem",
+    "promotion",
+    "scroll",
+    "kinetic"
+  ]
+}

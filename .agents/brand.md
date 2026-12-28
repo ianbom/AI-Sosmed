@@ -1,0 +1,1 @@
+LiniWeb, software house Surabaya. Dahulukan konsultasi WhatsApp yang relevan. Baca brand/BRAND-GUIDELINES.md, brand/BRAND-VOICE.md dan brand/business-facts.json. Klaim wajib terlacak ke halaman resmi atau persetujuan pemilik. Lihat docs/BRAND-AUDIT.md.

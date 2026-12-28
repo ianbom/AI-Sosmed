@@ -1,0 +1,2 @@
+# Logo
+Gunakan assets/logos/navigation.svg dengan viewBox 24×24, bentuk putih di kotak ink seperti navigasi 36 px dengan ikon 20 px dan ruang 8 px. Pertahankan rasio 1:1. Favicon icon.svg (32×32) dan favicon.ico hanya untuk ikon situs. Foto profil LW berbeda. File wordmark dan varian resmi terang/gelap belum tersedia. Jangan menjiplak, meregangkan, memutar, mengganti warna ikon atau menganggap teks akun sebagai wordmark. Usulan minimum sosial 64 px dan ruang luar minimal 16 px. Periksa tampilan kecil.

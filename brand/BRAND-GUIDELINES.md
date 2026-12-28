@@ -1,0 +1,2 @@
+# LiniWeb
+Bantu pemilik usaha memahami cara calon pelanggan menemukan layanan dan menghubungi mereka. Gunakan satu persoalan, contoh konkret, dan satu tindakan. Urutan bukti ialah panduan pemilik, aset asli, situs, pola Instagram terbaru, kemudian usulan. Periksa business-facts.json dan tanggalnya sebelum menyebut harga. Seluruh adaptasi media sosial berstatus usulan. Rujuk LOGO-GUIDELINES, TYPOGRAPHY, COLOR-SYSTEM, VISUAL-DIRECTION dan MOTION-GUIDELINES.

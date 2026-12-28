@@ -1,0 +1,42 @@
+{
+  "asOf": "2026-12-28",
+  "sources": [
+    "https://www.liniweb.site/id",
+    "https://www.liniweb.site/id/cases",
+    "https://www.liniweb.site/id/contact",
+    "https://www.instagram.com/liniweb.id/"
+  ],
+  "name": "LiniWeb",
+  "location": "Surabaya, Jawa Timur, Indonesia",
+  "whatsapp": "https://wa.me/6285151994724",
+  "email": "mail@liniweb.site",
+  "instagram": "@liniweb.id",
+  "services": [
+    "Landing Page",
+    "Company Profile",
+    "E-Commerce",
+    "Desain Website & UI/UX",
+    "Website Custom termasuk sistem berbasis web, reservasi, inventaris, dan manajemen operasional"
+  ],
+  "pricing": {
+    "Landing Page": "Mulai dari Rp1.000.000",
+    "Company Profile": "Mulai dari Rp1.500.000",
+    "E-Commerce": "Mulai dari Rp2.500.000",
+    "Custom Website": "Harga sesuai kebutuhan"
+  },
+  "qualifier": "Harga merupakan estimasi awal dan dapat berubah sesuai kebutuhan fitur serta kompleksitas proyek.",
+  "portfolio": {
+    "VYREN": {
+      "category": "E-Commerce Fashion",
+      "asset": "portfolio/vyren.webp",
+      "source": "https://www.liniweb.site/id/cases"
+    }
+  },
+  "unverified": [
+    "Testimoni dan hasil kuantitatif",
+    "Status promo Instagram",
+    "Relasi klien VYREN",
+    "Kinerja unggahan",
+    "Paket mandiri aplikasi web"
+  ]
+}

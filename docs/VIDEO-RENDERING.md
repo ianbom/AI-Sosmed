@@ -1,0 +1,7 @@
+# Video lokal
+Gunakan `npm run preview` lalu pilih ID. Studio menampilkan kalender. Gerak dihitung per frame melalui Remotion. Jalankan `npm run render:reels -- --id=reels-002` untuk contoh karya. Gunakan opsi tambahan `--force` untuk render ulang video yang sama. Render tanpa perubahan menggunakan hasil yang sudah diverifikasi ulang.
+
+- Atur scenes dengan text, voice, subtitle, visual, animation dan duration dalam detik. Durasi total 15–45 detik dan jumlah frame harus cocok pada 30 fps. Pilih visual form (objek merek), type (teks), site (situs), portfolio (karya asli), cta (penutup). animation menjelaskan storyboard. Gerak aktual dikendalikan template dan visual dalam src/index.tsx.
+- Teks subtitle tampil secara default. Set subtitles ke false untuk menonaktifkan tampilan. Teks narasi tidak diubah menjadi suara otomatis. Untuk rekaman atau musik berizin, simpan di brand/assets/audio/, daftarkan di assets dan tentukan audio atau music relatif terhadap brand/assets/. Sinkronkan durasi, periksa volume dan hak pakai. Gunakan hanya materi yang diizinkan.
+- Hasil berupa MP4 1080×1920 H.264 yuv420p, PNG sampul, TXT caption, TXT naskah, SRT, dan Markdown storyboard. Jika encoder mengeluarkan rentang penuh yuvj420p, FFmpeg mengonversi ke rentang terbatas sebelum FFprobe memeriksa hasil. Dua proses frame per video, satu video per giliran.
+- Periksa adegan awal dan akhir, sinkronisasi, posisi takarir dan transisi. File .partial.mp4 tidak dianggap hasil jadi. Hasil lama yang berubah dicadangkan dengan akhiran .bak.

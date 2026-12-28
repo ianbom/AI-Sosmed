@@ -1,0 +1,3138 @@
+[
+  {
+    "id": "story-002",
+    "title": "Dari mana pelanggan menemukan Anda?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Edukasi website",
+    "stage": "awareness",
+    "audience": "Bisnis lokal",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Dari mana pelanggan menemukan Anda?",
+    "body": "Bandingkan dua jalur yang paling sering Anda dengar saat menerima pesanan.",
+    "caption": "Dari mana pelanggan menemukan Anda?\n\nBandingkan dua jalur yang paling sering Anda dengar saat menerima pesanan.\n\nPilih Instagram atau pencarian.",
+    "cta": "Pilih Instagram atau pencarian.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisLokal",
+      "#DesainWebsite"
+    ],
+    "visual": "Kosongkan area kiri bawah untuk stiker polling dua pilihan. Akhiri dengan ajakan “Pilih Instagram atau pencarian.”",
+    "template": "poll",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-01T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-002",
+    "metrics": {}
+  },
+  {
+    "id": "feed-001",
+    "title": "Bisnis Anda Sudah Punya Instagram. Masih Perlu Website?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "feed",
+    "pillar": "Edukasi website",
+    "stage": "awareness",
+    "audience": "Pemilik UMKM",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Bisnis Anda Sudah Punya Instagram. Masih Perlu Website?",
+    "body": "Instagram membantu orang menemukan bisnis Anda. Website memudahkan mereka membandingkan layanan dan memilih cara memesan.",
+    "caption": "Bisnis Anda Sudah Punya Instagram. Masih Perlu Website?\n\nInstagram membantu orang menemukan bisnis Anda. Website memudahkan mereka membandingkan layanan dan memilih cara memesan.\n\nCek tautan di bio Anda.",
+    "cta": "Cek tautan di bio Anda.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#DesainWebsite"
+    ],
+    "visual": "Pisahkan pertanyaan dari konteks. Gunakan objek biru di atas latar hero dan arahkan mata ke tautan.",
+    "template": "education",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-01T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/feed/feed-001",
+    "metrics": {},
+    "emphasis": "Masih Perlu Website?"
+  },
+  {
+    "id": "carousel-001",
+    "title": "5 Tanda Bisnis Anda Membutuhkan Website",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "carousel",
+    "pillar": "Masalah dan solusi",
+    "stage": "consideration",
+    "audience": "Bisnis yang mengandalkan Instagram",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "5 Tanda Bisnis Anda Membutuhkan Website",
+    "body": "Coba ingat lima percakapan terakhir dengan calon pembeli. Apakah mereka kesulitan mencari informasi yang sama?",
+    "caption": "5 Tanda Bisnis Anda Membutuhkan Website\n\nCoba ingat lima percakapan terakhir dengan calon pembeli. Apakah mereka kesulitan mencari informasi yang sama?\n\nCeritakan kendalanya lewat WhatsApp di bio.",
+    "cta": "Ceritakan kendalanya lewat WhatsApp di bio.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisInstagram",
+      "#JasaWebsite"
+    ],
+    "visual": "Sampul angka besar. Satu tanda dan satu tindakan per slide. Tutup dengan konsultasi WhatsApp.",
+    "template": "education",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-02T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/carousel/carousel-001",
+    "metrics": {},
+    "slides": [
+      [
+        "5 Tanda Bisnis Anda Membutuhkan Website",
+        "Berapa yang Anda alami?"
+      ],
+      [
+        "Pertanyaan yang sama terus masuk.",
+        "“Buka jam berapa?” Tampilkan jam operasional, alamat, dan cara memesan di satu halaman."
+      ],
+      [
+        "Informasi bisnis tersebar.",
+        "Harga ada di sorotan, alamat di bio, dan syarat pesanan di chat. Satukan tautannya agar mudah dibagikan."
+      ],
+      [
+        "Produk sulit ditemukan.",
+        "Coba cari satu produk dari unggahan lama. Katalog dengan kategori membantu pelanggan menemukan pilihannya."
+      ],
+      [
+        "Calon klien meminta contoh karya.",
+        "Siapkan galeri berisi foto asli, lingkup pekerjaan, dan penjelasan singkat tiap proyek."
+      ],
+      [
+        "Pelanggan bingung harus mulai dari mana.",
+        "Setelah penjelasan layanan, beri satu langkah yang jelas, seperti memilih jadwal atau meminta penawaran."
+      ],
+      [
+        "Mana yang paling sering terjadi?",
+        "Bahas kebutuhan website bisnis Anda bersama LiniWeb."
+      ]
+    ]
+  },
+  {
+    "id": "story-003",
+    "title": "Apa isi DM yang paling sering masuk?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Masalah dan solusi",
+    "stage": "awareness",
+    "audience": "Pemilik UMKM",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Apa isi DM yang paling sering masuk?",
+    "body": "Tulis satu pertanyaan umum tanpa menyertakan identitas pelanggan.",
+    "caption": "Apa isi DM yang paling sering masuk?\n\nTulis satu pertanyaan umum tanpa menyertakan identitas pelanggan.\n\nIsi kotak pertanyaan.",
+    "cta": "Isi kotak pertanyaan.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#JasaWebsite"
+    ],
+    "visual": "Sisakan area kiri bawah untuk kotak pertanyaan. Akhiri dengan ajakan “Isi kotak pertanyaan.”",
+    "template": "question",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-02T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-003",
+    "metrics": {}
+  },
+  {
+    "id": "story-001",
+    "title": "Masih Mengandalkan Instagram untuk Bisnis?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Masalah dan solusi",
+    "stage": "conversion",
+    "audience": "Pemilik bisnis lokal",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Masih Mengandalkan Instagram untuk Bisnis?",
+    "body": "Calon pelanggan sudah tertarik. Bisakah mereka menemukan layanan dan cara memesan tanpa menunggu balasan?",
+    "caption": "Masih Mengandalkan Instagram untuk Bisnis?\n\nCalon pelanggan sudah tertarik. Bisakah mereka menemukan layanan dan cara memesan tanpa menunggu balasan?\n\nKonsultasi lewat WhatsApp",
+    "cta": "Konsultasi lewat WhatsApp",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisLokal",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Pertanyaan dengan ruang jajak pendapat, contoh situs, lalu tombol konsultasi. Tambahkan stiker tautan WhatsApp secara manual.",
+    "template": "interactive",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-03T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-001",
+    "metrics": {},
+    "slides": [
+      [
+        "Masih Mengandalkan Instagram untuk Bisnis?",
+        "Seberapa sering Anda menjawab pertanyaan yang sama di DM?"
+      ],
+      [
+        "Satu tautan untuk pertanyaan rutin.",
+        "Letakkan jam buka, daftar layanan, dan cara memesan di website. Tautkan dari bio Instagram."
+      ],
+      [
+        "Mulai dari pertanyaan pelanggan Anda.",
+        "Kirim satu contoh pertanyaan ke LiniWeb. Kita bahas halaman yang Anda perlukan."
+      ]
+    ]
+  },
+  {
+    "id": "reels-001",
+    "title": "Kenapa Bisnis Anda Membutuhkan Website?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Edukasi website",
+    "stage": "consideration",
+    "audience": "Pemilik UMKM",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Kenapa Bisnis Anda Membutuhkan Website?",
+    "body": "Buka Instagram bisnis Anda sebagai calon pelanggan. Berapa lama sampai Anda menemukan harga, pilihan layanan, dan cara memesan?",
+    "caption": "Kenapa Bisnis Anda Membutuhkan Website?\n\nBuka Instagram bisnis Anda sebagai calon pelanggan. Berapa lama sampai Anda menemukan harga, pilihan layanan, dan cara memesan?\n\nBahas kebutuhan Anda lewat WhatsApp di bio.",
+    "cta": "Bahas kebutuhan Anda lewat WhatsApp di bio.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Teks kinetik, ilustrasi hero, pratinjau LiniWeb, ajakan konsultasi.",
+    "template": "education",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-03T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-001",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Kenapa bisnis Anda membutuhkan website?",
+        "voice": "Bayangkan Anda baru menemukan sebuah bisnis di Instagram.",
+        "subtitle": "Bayangkan Anda baru menemukan sebuah bisnis di Instagram.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Harga ada di mana?",
+        "voice": "Foto produknya menarik. Tapi di mana daftar harganya?",
+        "subtitle": "Foto produknya menarik. Tapi di mana daftar harganya?",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Satu tautan di bio.",
+        "voice": "Satu tautan bisa membawa Anda ke halaman layanan.",
+        "subtitle": "Satu tautan bisa membawa Anda ke halaman layanan.",
+        "visual": "site",
+        "duration": 4,
+        "animation": "Bingkai muncul dari bawah, lalu tampilan bergerak perlahan"
+      },
+      {
+        "text": "Lebih mudah memilih.",
+        "voice": "Di sana, Anda bisa membandingkan pilihan dan membaca cara memesan.",
+        "subtitle": "Di sana, Anda bisa membandingkan pilihan dan membaca cara memesan.",
+        "visual": "site",
+        "duration": 5,
+        "animation": "Bingkai muncul dari bawah, lalu tampilan bergerak perlahan"
+      },
+      {
+        "text": "Dari halaman ke percakapan.",
+        "voice": "Tombol WhatsApp memudahkan pertanyaan yang lebih spesifik.",
+        "subtitle": "Tombol WhatsApp memudahkan pertanyaan yang lebih spesifik.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Bahas website Anda bersama LiniWeb.",
+        "voice": "Buka tautan WhatsApp di bio untuk berkonsultasi.",
+        "subtitle": "Buka tautan WhatsApp di bio untuk berkonsultasi.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "feed-002",
+    "title": "VYREN",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "feed",
+    "pillar": "Portofolio",
+    "stage": "consideration",
+    "audience": "Pemilik toko fesyen",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "VYREN",
+    "body": "Pada tampilan awal VYREN, foto koleksi memenuhi bidang utama. Tombol koleksi memberi pengunjung arah untuk mulai menjelajah.",
+    "caption": "VYREN\n\nPada tampilan awal VYREN, foto koleksi memenuhi bidang utama. Tombol koleksi memberi pengunjung arah untuk mulai menjelajah.\n\nLihat karya di liniweb.site/id/cases",
+    "cta": "Lihat karya di liniweb.site/id/cases",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteFashion",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Bingkai lebar berisi hero dan awal katalog VYREN asli. Label E-Commerce Fashion.",
+    "template": "portfolio",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "portfolio/vyren.webp"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id/cases"
+    ],
+    "publishAt": "2027-01-04T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/feed/feed-002",
+    "metrics": {},
+    "portfolioLabel": "E-Commerce  /  Fashion"
+  },
+  {
+    "id": "story-004",
+    "title": "Produk habis masih bisa dipesan?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Tips konversi",
+    "stage": "retention",
+    "audience": "Pemilik toko online",
+    "objective": "Bantu pemilik website menjaga informasi tetap akurat",
+    "hook": "Produk habis masih bisa dipesan?",
+    "body": "Jelaskan apakah pembeli dapat menunggu stok berikutnya atau memilih varian lain.",
+    "caption": "Produk habis masih bisa dipesan?\n\nJelaskan apakah pembeli dapat menunggu stok berikutnya atau memilih varian lain.\n\nPeriksa satu produk.",
+    "cta": "Periksa satu produk.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#TokoOnline",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Judul kiri atas dan satu benda metalik pada bidang biru muda. Akhiri dengan ajakan “Periksa satu produk.”",
+    "template": "tips",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-04T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-004",
+    "metrics": {}
+  },
+  {
+    "id": "story-005",
+    "title": "Boleh meminta revisi?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Tanya jawab",
+    "stage": "consideration",
+    "audience": "Pemilik UKM",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Boleh meminta revisi?",
+    "body": "Revisi mengikuti ruang lingkup dan kesepakatan proyek. Bahas perubahan fitur sejak awal.",
+    "caption": "Boleh meminta revisi?\n\nRevisi mengikuti ruang lingkup dan kesepakatan proyek. Bahas perubahan fitur sejak awal.\n\nCatat bagian yang ingin diubah.",
+    "cta": "Catat bagian yang ingin diubah.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UKM",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Pertanyaan utama di atas jawaban singkat pada bidang lilac. Akhiri dengan ajakan “Catat bagian yang ingin diubah.”",
+    "template": "faq",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-05T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-005",
+    "metrics": {}
+  },
+  {
+    "id": "feed-003",
+    "title": "Domain dan hosting sudah termasuk?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "feed",
+    "pillar": "Tanya jawab",
+    "stage": "consideration",
+    "audience": "Pemilik UMKM",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Domain dan hosting sudah termasuk?",
+    "body": "Biayanya mengikuti paket dan kebutuhan. Minta rincian biaya awal serta perpanjangan sebelum menyetujui penawaran.",
+    "caption": "Domain dan hosting sudah termasuk?\n\nBiayanya mengikuti paket dan kebutuhan. Minta rincian biaya awal serta perpanjangan sebelum menyetujui penawaran.\n\nSimpan untuk konsultasi.",
+    "cta": "Simpan untuk konsultasi.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Letakkan pertanyaan pada bidang ungu muda, lalu bedakan dua jenis biaya.",
+    "template": "faq",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-05T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/feed/feed-003",
+    "metrics": {}
+  },
+  {
+    "id": "reels-002",
+    "title": "Menelusuri toko online VYREN",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Portofolio",
+    "stage": "consideration",
+    "audience": "Pemilik toko fesyen",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Menelusuri toko online VYREN",
+    "body": "Bagaimana menampilkan banyak produk tanpa membuat pengunjung kehilangan arah? Perhatikan pergantian foto koleksi dan deretan produk pada desain VYREN.",
+    "caption": "Menelusuri toko online VYREN\n\nBagaimana menampilkan banyak produk tanpa membuat pengunjung kehilangan arah? Perhatikan pergantian foto koleksi dan deretan produk pada desain VYREN.\n\nLihat portofolio LiniWeb di tautan bio.",
+    "cta": "Lihat portofolio LiniWeb di tautan bio.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteFashion",
+      "#DesainWebsite"
+    ],
+    "visual": "Gerakkan pratinjau VYREN dari hero ke deretan produk. Pertahankan proporsi dan warna karya.",
+    "template": "portfolio",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "portfolio/vyren.webp"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id/cases"
+    ],
+    "publishAt": "2027-01-06T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-002",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "VYREN",
+        "voice": "Mari lihat desain toko online VYREN di portofolio LiniWeb.",
+        "subtitle": "Mari lihat desain toko online VYREN di portofolio LiniWeb.",
+        "visual": "portfolio",
+        "duration": 4,
+        "animation": "Buka tampilan awal VYREN"
+      },
+      {
+        "text": "Mulai dari koleksi.",
+        "voice": "Bagaimana pengunjung tahu harus mulai dari mana?",
+        "subtitle": "Bagaimana pengunjung tahu harus mulai dari mana?",
+        "visual": "portfolio",
+        "duration": 4,
+        "animation": "Fokus pada tautan koleksi"
+      },
+      {
+        "text": "Satu fokus utama.",
+        "voice": "Foto lebar memperkenalkan suasana koleksi musim ini.",
+        "subtitle": "Foto lebar memperkenalkan suasana koleksi musim ini.",
+        "visual": "portfolio",
+        "duration": 4,
+        "animation": "Tahan foto utama"
+      },
+      {
+        "text": "Produk berdampingan.",
+        "voice": "Di bawahnya, deretan foto memperlihatkan potongan dan warna tiap produk.",
+        "subtitle": "Di bawahnya, deretan foto memperlihatkan potongan dan warna tiap produk.",
+        "visual": "portfolio",
+        "duration": 5,
+        "animation": "Gulir ke deretan produk"
+      },
+      {
+        "text": "Ritme katalog.",
+        "voice": "Foto editorial memberi jeda sebelum pilihan produk berikutnya.",
+        "subtitle": "Foto editorial memberi jeda sebelum pilihan produk berikutnya.",
+        "visual": "portfolio",
+        "duration": 4,
+        "animation": "Gulir ke foto editorial"
+      },
+      {
+        "text": "Punya katalog sendiri?",
+        "voice": "Bahas tampilan toko Anda bersama LiniWeb lewat WhatsApp.",
+        "subtitle": "Bahas tampilan toko Anda bersama LiniWeb lewat WhatsApp.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ],
+    "portfolioLabel": "E-Commerce  /  Fashion"
+  },
+  {
+    "id": "story-006",
+    "title": "Mulai desain dari selembar kertas",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Di balik layar",
+    "stage": "awareness",
+    "audience": "Penyedia jasa",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Mulai desain dari selembar kertas",
+    "body": "Gambar tiga kotak untuk judul, bukti pekerjaan, dan cara menghubungi Anda. Urutkan sebelum memilih warna.",
+    "caption": "Mulai desain dari selembar kertas\n\nGambar tiga kotak untuk judul, bukti pekerjaan, dan cara menghubungi Anda. Urutkan sebelum memilih warna.\n\nCoba sketsa sendiri.",
+    "cta": "Coba sketsa sendiri.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#JasaProfesional",
+      "#DesainWebsite"
+    ],
+    "visual": "Beri contoh hasil akhir lewat cuplikan situs, uraikan satu langkah persiapan. Akhiri dengan ajakan “Coba sketsa sendiri.”",
+    "template": "backstage",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-06T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-006",
+    "metrics": {}
+  },
+  {
+    "id": "story-007",
+    "title": "Koleksi VYREN",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Portofolio",
+    "stage": "consideration",
+    "audience": "Pemilik toko fesyen",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Koleksi VYREN",
+    "body": "Perhatikan urutan foto koleksi lalu katalog. Bagian mana yang lebih dulu Anda lihat?",
+    "caption": "VYREN\n\nPerhatikan urutan foto koleksi lalu katalog. Bagian mana yang lebih dulu Anda lihat?\n\nLihat karya di liniweb.site/id/cases",
+    "cta": "Lihat karya di liniweb.site/id/cases",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteFashion",
+      "#JasaWebsite"
+    ],
+    "visual": "Bingkai hero VYREN dengan warna aslinya. Akhiri dengan ajakan “Lihat karya di liniweb.site/id/cases”",
+    "template": "portfolio",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "portfolio/vyren.webp"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id/cases"
+    ],
+    "publishAt": "2027-01-07T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-007",
+    "metrics": {},
+    "portfolioLabel": "E-Commerce  /  Fashion"
+  },
+  {
+    "id": "carousel-002",
+    "title": "Siapkan bahan website dalam tiga langkah",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "carousel",
+    "pillar": "Proses pengembangan",
+    "stage": "consideration",
+    "audience": "Pemilik UMKM",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Siapkan bahan website dalam tiga langkah",
+    "body": "Mulai dari catatan di ponsel. Pilih satu layanan yang paling sering ditanyakan.",
+    "caption": "Siapkan bahan website dalam tiga langkah\n\nMulai dari catatan di ponsel. Pilih satu layanan yang paling sering ditanyakan.\n\nSimpan daftar ini untuk rapat awal.",
+    "cta": "Simpan daftar ini untuk rapat awal.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#JasaWebsite"
+    ],
+    "visual": "Buka dengan siapkan bahan website dalam tiga langkah. Beri nomor pada tentukan pembaca, kumpulkan bukti, pilih satu tindakan. Tutup dengan panah jingga.",
+    "template": "guide",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-07T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/carousel/carousel-002",
+    "metrics": {},
+    "slides": [
+      [
+        "Siapkan bahan website dalam tiga langkah",
+        "Mulai dari catatan di ponsel. Pilih satu layanan yang paling sering ditanyakan."
+      ],
+      [
+        "Tentukan pembaca",
+        "Tuliskan siapa yang biasanya bertanya dan informasi apa yang mereka butuhkan."
+      ],
+      [
+        "Kumpulkan bukti",
+        "Pilih foto yang boleh dipublikasikan. Tambahkan keterangan pekerjaan Anda."
+      ],
+      [
+        "Pilih satu tindakan",
+        "Tentukan apakah pengunjung perlu meminta penawaran atau membuat janji."
+      ],
+      [
+        "Sudah siap berdiskusi?",
+        "Bawa catatan tujuan, foto berizin, dan langkah akhir yang Anda pilih."
+      ]
+    ]
+  },
+  {
+    "id": "reels-003",
+    "title": "Tombol beli Anda mudah ditemukan?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Tips konversi",
+    "stage": "awareness",
+    "audience": "Pemilik toko online",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Tombol beli Anda mudah ditemukan?",
+    "body": "Setelah melihat harga, ke mana jempol Anda bergerak? Letakkan tombol dekat harga dan pilihan ukuran. Tulis Tambah ke keranjang jika itu langkah berikutnya. Minta orang lain mencobanya tanpa arahan.",
+    "caption": "Tombol beli Anda mudah ditemukan?\n\nSetelah melihat harga, ke mana jempol Anda bergerak? Letakkan tombol dekat harga dan pilihan ukuran. Tulis Tambah ke keranjang jika itu langkah berikutnya. Minta orang lain mencobanya tanpa arahan.\n\nSimpan untuk audit toko Anda.",
+    "cta": "Simpan untuk audit toko Anda.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#TokoOnline",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Gunakan teks besar untuk dekatkan tombol, beri nama yang jelas, dan uji lagi. Gerakkan objek metalik sesuai pergantian ide. Akhiri dengan ajakan yang terbaca.",
+    "template": "tips",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-08T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-003",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Tombol beli Anda mudah ditemukan?",
+        "voice": "Coba buka halaman produk dari ponsel.",
+        "subtitle": "Coba buka halaman produk dari ponsel.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Setelah melihat harga, ke mana jempol Anda bergerak?",
+        "voice": "Setelah melihat harga, ke mana jempol Anda bergerak?",
+        "subtitle": "Setelah melihat harga, ke mana jempol Anda bergerak?",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Dekatkan tombol",
+        "voice": "Letakkan tombol dekat harga dan pilihan ukuran.",
+        "subtitle": "Letakkan tombol dekat harga dan pilihan ukuran.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Beri nama yang jelas",
+        "voice": "Tulis Tambah ke keranjang jika itu langkah berikutnya.",
+        "subtitle": "Tulis Tambah ke keranjang jika itu langkah berikutnya.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Uji lagi",
+        "voice": "Minta orang lain mencobanya tanpa arahan.",
+        "subtitle": "Minta orang lain mencobanya tanpa arahan.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Simpan untuk audit toko Anda.",
+        "voice": "Simpan untuk audit toko Anda.",
+        "subtitle": "Simpan untuk audit toko Anda.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "story-008",
+    "title": "Pelanggan Anda biasanya mencari apa?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Digitalisasi bisnis",
+    "stage": "awareness",
+    "audience": "Pemilik restoran",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Pelanggan Anda biasanya mencari apa?",
+    "body": "Saat membuka situs restoran dari ponsel, apakah menu atau lokasi lebih penting?",
+    "caption": "Pelanggan Anda biasanya mencari apa?\n\nSaat membuka situs restoran dari ponsel, apakah menu atau lokasi lebih penting?\n\nPilih menu atau lokasi.",
+    "cta": "Pilih menu atau lokasi.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisKuliner",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Kosongkan area kiri bawah untuk stiker polling dua pilihan. Akhiri dengan ajakan “Pilih menu atau lokasi.”",
+    "template": "poll",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-08T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-008",
+    "metrics": {}
+  },
+  {
+    "id": "story-009",
+    "title": "Punya satu penawaran utama?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Pemilik UMKM",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Punya satu penawaran utama?",
+    "body": "Ceritakan siapa pembelinya dan apa yang perlu mereka lakukan setelah membaca penawaran.",
+    "caption": "Punya satu penawaran utama?\n\nCeritakan siapa pembelinya dan apa yang perlu mereka lakukan setelah membaca penawaran.\n\nBahas landing page lewat WhatsApp.",
+    "cta": "Bahas landing page lewat WhatsApp.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Latar hero dan panah jingga. Tambahkan stiker tautan WhatsApp. Akhiri dengan ajakan “Bahas landing page lewat WhatsApp.”",
+    "template": "consultation",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-09T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-009",
+    "metrics": {}
+  },
+  {
+    "id": "feed-004",
+    "title": "Menu yang bisa dibaca tanpa mencubit layar",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "feed",
+    "pillar": "Tips konversi",
+    "stage": "awareness",
+    "audience": "Pemilik restoran",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Menu yang bisa dibaca tanpa mencubit layar",
+    "body": "Tulis nama menu dan harga sebagai teks. Foto menu cetak sering membuat pelanggan harus memperbesar layar ponsel.",
+    "caption": "Menu yang bisa dibaca tanpa mencubit layar\n\nTulis nama menu dan harga sebagai teks. Foto menu cetak sering membuat pelanggan harus memperbesar layar ponsel.\n\nCoba buka menu Anda dari HP.",
+    "cta": "Coba buka menu Anda dari HP.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisKuliner",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Sorot kata menu di atas bidang biru muda dan beri ruang untuk contoh harga.",
+    "template": "tips",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-09T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/feed/feed-004",
+    "metrics": {}
+  },
+  {
+    "id": "reels-004",
+    "title": "Ubah judul yang terlalu umum",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Sebelum dan sesudah",
+    "stage": "consideration",
+    "audience": "Penyedia jasa profesional",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Ubah judul yang terlalu umum",
+    "body": "Selamat datang belum menjelaskan layanan Anda. Pembaca harus menggulir untuk menemukan bidang usaha. Coba kalimat desain interior untuk apartemen kecil di Surabaya. Calon klien bisa segera menilai kecocokannya.",
+    "caption": "Ubah judul yang terlalu umum\n\nSelamat datang belum menjelaskan layanan Anda. Pembaca harus menggulir untuk menemukan bidang usaha. Coba kalimat desain interior untuk apartemen kecil di Surabaya. Calon klien bisa segera menilai kecocokannya.\n\nCoba tulis ulang judul Anda.",
+    "cta": "Coba tulis ulang judul Anda.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#JasaProfesional",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Bandingkan dua judul ilustratif, satu umum dan satu spesifik. Tanpa klaim kinerja.",
+    "template": "transformation",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-10T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-004",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Ubah judul yang terlalu umum",
+        "voice": "Bayangkan halaman jasa desain interior.",
+        "subtitle": "Bayangkan halaman jasa desain interior.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "“Selamat datang”",
+        "voice": "Selamat datang belum menjelaskan layanan Anda.",
+        "subtitle": "Selamat datang belum menjelaskan layanan Anda.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Selamat datang",
+        "voice": "Pembaca harus menggulir untuk menemukan bidang usaha.",
+        "subtitle": "Pembaca harus menggulir untuk menemukan bidang usaha.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Bandingkan dua contoh kalimat dan pindahkan penekanan"
+      },
+      {
+        "text": "Desain interior apartemen kecil di Surabaya",
+        "voice": "Coba kalimat desain interior untuk apartemen kecil di Surabaya.",
+        "subtitle": "Coba kalimat desain interior untuk apartemen kecil di Surabaya.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Bandingkan dua contoh kalimat dan pindahkan penekanan"
+      },
+      {
+        "text": "Lebih spesifik",
+        "voice": "Calon klien bisa segera menilai kecocokannya.",
+        "subtitle": "Calon klien bisa segera menilai kecocokannya.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Bandingkan dua contoh kalimat dan pindahkan penekanan"
+      },
+      {
+        "text": "Coba tulis ulang judul Anda.",
+        "voice": "Coba tulis ulang judul Anda.",
+        "subtitle": "Coba tulis ulang judul Anda.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "story-010",
+    "title": "Judul yang langsung menjelaskan usaha",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Inspirasi desain",
+    "stage": "consideration",
+    "audience": "Pendiri startup",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Judul yang langsung menjelaskan usaha",
+    "body": "Lihat contoh beranda LiniWeb. Nama layanan muncul sebelum penjelasan lebih rinci.",
+    "caption": "Judul yang langsung menjelaskan usaha\n\nLihat contoh beranda LiniWeb. Nama layanan muncul sebelum penjelasan lebih rinci.\n\nBuka contoh di bio.",
+    "cta": "Buka contoh di bio.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#StartupIndonesia",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Perlihatkan hero LiniWeb tanpa mengganti teksnya. Akhiri dengan ajakan “Buka contoh di bio.”",
+    "template": "preview",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-10T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-010",
+    "metrics": {}
+  },
+  {
+    "id": "story-011",
+    "title": "Apa yang perlu diketahui sebelum datang?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Tanya jawab",
+    "stage": "awareness",
+    "audience": "Pengelola klinik",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Apa yang perlu diketahui sebelum datang?",
+    "body": "Pilih pertanyaan seputar jam layanan atau pendaftaran. Jangan tulis data kesehatan pribadi.",
+    "caption": "Apa yang perlu diketahui sebelum datang?\n\nPilih pertanyaan seputar jam layanan atau pendaftaran. Jangan tulis data kesehatan pribadi.\n\nKirim pertanyaan umum.",
+    "cta": "Kirim pertanyaan umum.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteKlinik",
+      "#DesainWebsite"
+    ],
+    "visual": "Sisakan area kiri bawah untuk kotak pertanyaan. Akhiri dengan ajakan “Kirim pertanyaan umum.”",
+    "template": "question",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-11T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-011",
+    "metrics": {}
+  },
+  {
+    "id": "carousel-003",
+    "title": "Uji website Anda dengan satu tangan",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "carousel",
+    "pillar": "Tips konversi",
+    "stage": "retention",
+    "audience": "Bisnis lokal",
+    "objective": "Bantu pemilik website menjaga informasi tetap akurat",
+    "hook": "Uji website Anda dengan satu tangan",
+    "body": "Buka halaman dari tautan bio memakai ponsel. Coba sebagai pengunjung baru.",
+    "caption": "Uji website Anda dengan satu tangan\n\nBuka halaman dari tautan bio memakai ponsel. Coba sebagai pengunjung baru.\n\nBagikan ke pengelola website.",
+    "cta": "Bagikan ke pengelola website.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisLokal",
+      "#DesainWebsite"
+    ],
+    "visual": "Buka dengan uji website anda dengan satu tangan. Beri nomor pada baca layar pertama, cari kontak, cek tujuan tautan. Tutup dengan panah jingga.",
+    "template": "audit",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-11T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/carousel/carousel-003",
+    "metrics": {},
+    "slides": [
+      [
+        "Uji website Anda dengan satu tangan",
+        "Buka halaman dari tautan bio memakai ponsel. Coba sebagai pengunjung baru."
+      ],
+      [
+        "Baca layar pertama",
+        "Bisakah Anda menjelaskan layanan tanpa menggulir halaman?"
+      ],
+      [
+        "Cari kontak",
+        "Uji apakah tombol bisa dijangkau tanpa menutupi tulisan."
+      ],
+      [
+        "Cek tujuan tautan",
+        "Pastikan nomor tujuan benar. Tak perlu mengirim pesan uji."
+      ],
+      [
+        "Di mana Anda terhenti?",
+        "Catat hanya langkah pertama yang menyulitkan. Uji lagi setelah diperbaiki."
+      ]
+    ]
+  },
+  {
+    "id": "reels-005",
+    "title": "Alamat cabang sering tertukar?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Masalah dan solusi",
+    "stage": "awareness",
+    "audience": "Pemilik restoran",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Alamat cabang sering tertukar?",
+    "body": "Ada dua cabang dengan nama hampir sama. Tulis nama kawasan setelah nama restoran. Pasang tautan peta untuk setiap alamat dan cek pin lokasinya. Sertakan waktu layanan masing-masing cabang.",
+    "caption": "Alamat cabang sering tertukar?\n\nAda dua cabang dengan nama hampir sama. Tulis nama kawasan setelah nama restoran. Pasang tautan peta untuk setiap alamat dan cek pin lokasinya. Sertakan waktu layanan masing-masing cabang.\n\nBagikan ke pengelola cabang.",
+    "cta": "Bagikan ke pengelola cabang.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisKuliner",
+      "#JasaWebsite"
+    ],
+    "visual": "Gunakan teks besar untuk bedakan lokasi, cocokkan peta, dan periksa jam buka. Gerakkan objek metalik sesuai pergantian ide. Akhiri dengan ajakan yang terbaca.",
+    "template": "problem",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-12T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-005",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Alamat cabang sering tertukar?",
+        "voice": "Bayangkan pelanggan sudah dalam perjalanan.",
+        "subtitle": "Bayangkan pelanggan sudah dalam perjalanan.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Ada dua cabang dengan nama hampir sama.",
+        "voice": "Ada dua cabang dengan nama hampir sama.",
+        "subtitle": "Ada dua cabang dengan nama hampir sama.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Bedakan lokasi",
+        "voice": "Tulis nama kawasan setelah nama restoran.",
+        "subtitle": "Tulis nama kawasan setelah nama restoran.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Cocokkan peta",
+        "voice": "Pasang tautan peta untuk setiap alamat dan cek pin lokasinya.",
+        "subtitle": "Pasang tautan peta untuk setiap alamat dan cek pin lokasinya.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Periksa jam buka",
+        "voice": "Sertakan waktu layanan masing-masing cabang.",
+        "subtitle": "Sertakan waktu layanan masing-masing cabang.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Bagikan ke pengelola cabang.",
+        "voice": "Bagikan ke pengelola cabang.",
+        "subtitle": "Bagikan ke pengelola cabang.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "story-012",
+    "title": "Foto ini milik unit yang mana?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Kepercayaan",
+    "stage": "retention",
+    "audience": "Agen properti",
+    "objective": "Bantu pemilik website menjaga informasi tetap akurat",
+    "hook": "Foto ini milik unit yang mana?",
+    "body": "Tambahkan kode unit dan tipe ruang pada galeri. Pisahkan foto ilustrasi dari kondisi aktual.",
+    "caption": "Foto ini milik unit yang mana?\n\nTambahkan kode unit dan tipe ruang pada galeri. Pisahkan foto ilustrasi dari kondisi aktual.\n\nTinjau keterangan foto.",
+    "cta": "Tinjau keterangan foto.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteProperti",
+      "#JasaWebsite"
+    ],
+    "visual": "Judul kiri atas dan satu benda metalik pada bidang biru muda. Akhiri dengan ajakan “Tinjau keterangan foto.”",
+    "template": "tips",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-12T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-012",
+    "metrics": {}
+  },
+  {
+    "id": "story-013",
+    "title": "Satu profil untuk calon mitra",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Penyedia jasa",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Satu profil untuk calon mitra",
+    "body": "Kenalkan bidang usaha, tim, dan contoh pekerjaan dalam satu website company profile.",
+    "caption": "Satu profil untuk calon mitra\n\nKenalkan bidang usaha, tim, dan contoh pekerjaan dalam satu website company profile.\n\nMinta rincian melalui WhatsApp.",
+    "cta": "Minta rincian melalui WhatsApp.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#JasaProfesional",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Latar gelap dengan sorotan layanan. Tambahkan tautan WhatsApp. Akhiri dengan ajakan “Minta rincian melalui WhatsApp.”",
+    "template": "promotion",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-13T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-013",
+    "metrics": {}
+  },
+  {
+    "id": "feed-005",
+    "title": "Satu produk atau banyak layanan?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "feed",
+    "pillar": "Digitalisasi bisnis",
+    "stage": "consideration",
+    "audience": "Pendiri startup",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Satu produk atau banyak layanan?",
+    "body": "Satu kampanye bisa memakai landing page. Jika pengunjung perlu mengenal tim dan layanan, pertimbangkan company profile.",
+    "caption": "Satu produk atau banyak layanan?\n\nSatu kampanye bisa memakai landing page. Jika pengunjung perlu mengenal tim dan layanan, pertimbangkan company profile.\n\nBandingkan kebutuhan Anda.",
+    "cta": "Bandingkan kebutuhan Anda.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#StartupIndonesia",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Pisahkan tujuan kampanye dan informasi perusahaan dengan jeda baris.",
+    "template": "comparison",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-13T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/feed/feed-005",
+    "metrics": {}
+  },
+  {
+    "id": "reels-006",
+    "title": "Sebelum tamu menekan pesan",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Digitalisasi bisnis",
+    "stage": "consideration",
+    "audience": "Pengelola villa",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Sebelum tamu menekan pesan",
+    "body": "Galeri saja belum menjawab soal kapasitas. Dekatkan jumlah tamu dan tipe ranjang dengan foto. Minta tanggal masuk dan keluar sebelum menanyakan ketersediaan. Jelaskan kapan reservasi dianggap sah.",
+    "caption": "Sebelum tamu menekan pesan\n\nGaleri saja belum menjawab soal kapasitas. Dekatkan jumlah tamu dan tipe ranjang dengan foto. Minta tanggal masuk dan keluar sebelum menanyakan ketersediaan. Jelaskan kapan reservasi dianggap sah.\n\nDiskusikan alur reservasi dengan LiniWeb.",
+    "cta": "Diskusikan alur reservasi dengan LiniWeb.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteVilla",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Gunakan teks besar untuk detail kamar, tanggal menginap, dan konfirmasi. Gerakkan objek metalik sesuai pergantian ide. Akhiri dengan ajakan yang terbaca.",
+    "template": "demo",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-14T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-006",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Sebelum tamu menekan pesan",
+        "voice": "Tamu ingin tahu apakah kamar cocok untuk keluarganya.",
+        "subtitle": "Tamu ingin tahu apakah kamar cocok untuk keluarganya.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Galeri saja belum menjawab soal kapasitas.",
+        "voice": "Galeri saja belum menjawab soal kapasitas.",
+        "subtitle": "Galeri saja belum menjawab soal kapasitas.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Detail kamar",
+        "voice": "Dekatkan jumlah tamu dan tipe ranjang dengan foto.",
+        "subtitle": "Dekatkan jumlah tamu dan tipe ranjang dengan foto.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Tanggal menginap",
+        "voice": "Minta tanggal masuk dan keluar sebelum menanyakan ketersediaan.",
+        "subtitle": "Minta tanggal masuk dan keluar sebelum menanyakan ketersediaan.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Konfirmasi",
+        "voice": "Jelaskan kapan reservasi dianggap sah.",
+        "subtitle": "Jelaskan kapan reservasi dianggap sah.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Diskusikan alur reservasi dengan LiniWeb.",
+        "voice": "Diskusikan alur reservasi dengan LiniWeb.",
+        "subtitle": "Diskusikan alur reservasi dengan LiniWeb.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "story-014",
+    "title": "Coba urutkan halaman sekolah",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Proses pengembangan",
+    "stage": "awareness",
+    "audience": "Lembaga pendidikan",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Coba urutkan halaman sekolah",
+    "body": "Mulai dari kebutuhan orang tua. Jadwal, biaya, dan syarat masuk bisa dikelompokkan di halaman penerimaan.",
+    "caption": "Coba urutkan halaman sekolah\n\nMulai dari kebutuhan orang tua. Jadwal, biaya, dan syarat masuk bisa dikelompokkan di halaman penerimaan.\n\nAjak tim menyusun urutan.",
+    "cta": "Ajak tim menyusun urutan.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteSekolah",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Beri contoh hasil akhir lewat cuplikan situs, uraikan satu langkah persiapan. Akhiri dengan ajakan “Ajak tim menyusun urutan.”",
+    "template": "backstage",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-14T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-014",
+    "metrics": {}
+  },
+  {
+    "id": "story-015",
+    "title": "Apa yang paling sering ditanyakan tamu?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Masalah dan solusi",
+    "stage": "awareness",
+    "audience": "Pengelola villa",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Apa yang paling sering ditanyakan tamu?",
+    "body": "Gunakan hasil pilihan sebagai bahan pembaruan bagian tanya jawab.",
+    "caption": "Apa yang paling sering ditanyakan tamu?\n\nGunakan hasil pilihan sebagai bahan pembaruan bagian tanya jawab.\n\nPilih fasilitas atau akses.",
+    "cta": "Pilih fasilitas atau akses.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteVilla",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Kosongkan area kiri bawah untuk stiker polling dua pilihan. Akhiri dengan ajakan “Pilih fasilitas atau akses.”",
+    "template": "poll",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-15T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-015",
+    "metrics": {}
+  },
+  {
+    "id": "carousel-004",
+    "title": "Tiga hal yang membuat pencarian rumah melelahkan",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "carousel",
+    "pillar": "Masalah dan solusi",
+    "stage": "awareness",
+    "audience": "Agen properti",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Tiga hal yang membuat pencarian rumah melelahkan",
+    "body": "Bayangkan Anda membandingkan tiga rumah di daerah yang sama.",
+    "caption": "Tiga hal yang membuat pencarian rumah melelahkan\n\nBayangkan Anda membandingkan tiga rumah di daerah yang sama.\n\nTinjau satu halaman properti hari ini.",
+    "cta": "Tinjau satu halaman properti hari ini.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteProperti",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Buka dengan tiga hal yang membuat pencarian rumah melelahkan. Beri nomor pada lokasi terlalu umum, foto tanpa keterangan, status tak jelas. Tutup dengan panah jingga.",
+    "template": "mistakes",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-15T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/carousel/carousel-004",
+    "metrics": {},
+    "slides": [
+      [
+        "Tiga hal yang membuat pencarian rumah melelahkan",
+        "Bayangkan Anda membandingkan tiga rumah di daerah yang sama."
+      ],
+      [
+        "Lokasi terlalu umum",
+        "Sebutkan kawasan dan akses terdekat tanpa membagikan alamat privat."
+      ],
+      [
+        "Foto tanpa keterangan",
+        "Beri label ruang dan gunakan gambar yang sesuai dengan unit."
+      ],
+      [
+        "Status tak jelas",
+        "Pisahkan unit tersedia dan terjual. Periksa perubahan secara rutin."
+      ],
+      [
+        "Apa yang belum terlihat?",
+        "Bandingkan keterangan satu unit dengan pertanyaan yang sering masuk."
+      ]
+    ]
+  },
+  {
+    "id": "reels-007",
+    "title": "Mau menguji minat pada produk baru?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Pendiri startup",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Mau menguji minat pada produk baru?",
+    "body": "Terlalu banyak pilihan bisa membingungkan pengunjung. Sebutkan pekerjaan yang ingin dipermudah. Tunjukkan bagaimana produk bekerja dengan gambar yang akurat. Gunakan formulir minat yang ringkas dan jelaskan tindak lanjutnya.",
+    "caption": "Mau menguji minat pada produk baru?\n\nTerlalu banyak pilihan bisa membingungkan pengunjung. Sebutkan pekerjaan yang ingin dipermudah. Tunjukkan bagaimana produk bekerja dengan gambar yang akurat. Gunakan formulir minat yang ringkas dan jelaskan tindak lanjutnya.\n\nBahas landing page bersama LiniWeb.",
+    "cta": "Bahas landing page bersama LiniWeb.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#StartupIndonesia",
+      "#DesainWebsite"
+    ],
+    "visual": "Gunakan teks besar untuk satu masalah, satu contoh, dan satu ajakan. Gerakkan objek metalik sesuai pergantian ide. Akhiri dengan ajakan yang terbaca.",
+    "template": "promotion",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-16T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-007",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Mau menguji minat pada produk baru?",
+        "voice": "Satu halaman bisa memperkenalkan ide Anda.",
+        "subtitle": "Satu halaman bisa memperkenalkan ide Anda.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Terlalu banyak pilihan bisa membingungkan pengunjung.",
+        "voice": "Terlalu banyak pilihan bisa membingungkan pengunjung.",
+        "subtitle": "Terlalu banyak pilihan bisa membingungkan pengunjung.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Satu masalah",
+        "voice": "Sebutkan pekerjaan yang ingin dipermudah.",
+        "subtitle": "Sebutkan pekerjaan yang ingin dipermudah.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Satu contoh",
+        "voice": "Tunjukkan bagaimana produk bekerja dengan gambar yang akurat.",
+        "subtitle": "Tunjukkan bagaimana produk bekerja dengan gambar yang akurat.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Satu ajakan",
+        "voice": "Gunakan formulir minat yang ringkas dan jelaskan tindak lanjutnya.",
+        "subtitle": "Gunakan formulir minat yang ringkas dan jelaskan tindak lanjutnya.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Bahas landing page bersama LiniWeb.",
+        "voice": "Bahas landing page bersama LiniWeb.",
+        "subtitle": "Bahas landing page bersama LiniWeb.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "story-016",
+    "title": "Apakah website bisa dibuka dari HP?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Tanya jawab",
+    "stage": "consideration",
+    "audience": "Pemilik UMKM",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Apakah website bisa dibuka dari HP?",
+    "body": "Situs LiniWeb menjelaskan desain responsif untuk ponsel, tablet, dan desktop. Tetap uji halaman Anda di tiap ukuran.",
+    "caption": "Apakah website bisa dibuka dari HP?\n\nSitus LiniWeb menjelaskan desain responsif untuk ponsel, tablet, dan desktop. Tetap uji halaman Anda di tiap ukuran.\n\nCoba putar layar ponsel.",
+    "cta": "Coba putar layar ponsel.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#DesainWebsite"
+    ],
+    "visual": "Pertanyaan utama di atas jawaban singkat pada bidang lilac. Akhiri dengan ajakan “Coba putar layar ponsel.”",
+    "template": "faq",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-16T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-016",
+    "metrics": {}
+  },
+  {
+    "id": "story-017",
+    "title": "Berapa ukuran sebenarnya?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Tips konversi",
+    "stage": "retention",
+    "audience": "Pemilik toko online",
+    "objective": "Bantu pemilik website menjaga informasi tetap akurat",
+    "hook": "Berapa ukuran sebenarnya?",
+    "body": "Tambahkan ukuran dalam sentimeter di samping foto. Sebutan kecil dan besar bisa berbeda antarproduk.",
+    "caption": "Berapa ukuran sebenarnya?\n\nTambahkan ukuran dalam sentimeter di samping foto. Sebutan kecil dan besar bisa berbeda antarproduk.\n\nCek satu deskripsi.",
+    "cta": "Cek satu deskripsi.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#TokoOnline",
+      "#JasaWebsite"
+    ],
+    "visual": "Judul kiri atas dan satu benda metalik pada bidang biru muda. Akhiri dengan ajakan “Cek satu deskripsi.”",
+    "template": "tips",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-17T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-017",
+    "metrics": {}
+  },
+  {
+    "id": "feed-006",
+    "title": "Berapa biaya landing page?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "feed",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Pemilik UMKM",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Berapa biaya landing page?",
+    "body": "Mulai dari Rp1.000.000. Harga merupakan estimasi awal dan dapat berubah sesuai kebutuhan fitur serta kompleksitas proyek.",
+    "caption": "Berapa biaya landing page?\n\nMulai dari Rp1.000.000. Harga merupakan estimasi awal dan dapat berubah sesuai kebutuhan fitur serta kompleksitas proyek.\n\nMinta rincian lewat WhatsApp.",
+    "cta": "Minta rincian lewat WhatsApp.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#JasaWebsite"
+    ],
+    "visual": "Garis jingga pada harga awal, pertahankan keterangan estimasi dalam blok yang sama.",
+    "template": "pricing",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-17T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/feed/feed-006",
+    "metrics": {}
+  },
+  {
+    "id": "reels-008",
+    "title": "Kapan website bisa selesai?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Tanya jawab",
+    "stage": "consideration",
+    "audience": "Pemilik UMKM",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Kapan website bisa selesai?",
+    "body": "Jumlah halaman hanya salah satu faktor. Katalog sederhana berbeda dari sistem reservasi. Foto dan tulisan yang sudah siap memudahkan pembahasan proyek. Minta estimasi setelah tim memahami kebutuhan Anda.",
+    "caption": "Kapan website bisa selesai?\n\nJumlah halaman hanya salah satu faktor. Katalog sederhana berbeda dari sistem reservasi. Foto dan tulisan yang sudah siap memudahkan pembahasan proyek. Minta estimasi setelah tim memahami kebutuhan Anda.\n\nSiapkan daftar fitur untuk konsultasi.",
+    "cta": "Siapkan daftar fitur untuk konsultasi.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Gunakan teks besar untuk fitur, materi, dan kesepakatan. Gerakkan objek metalik sesuai pergantian ide. Akhiri dengan ajakan yang terbaca.",
+    "template": "kinetic",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-18T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-008",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Kapan website bisa selesai?",
+        "voice": "Jawabannya bergantung pada lingkup pekerjaan.",
+        "subtitle": "Jawabannya bergantung pada lingkup pekerjaan.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Tampilkan kata per kata, garis jingga mengikuti"
+      },
+      {
+        "text": "Jumlah halaman hanya salah satu faktor.",
+        "voice": "Jumlah halaman hanya salah satu faktor.",
+        "subtitle": "Jumlah halaman hanya salah satu faktor.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Tampilkan kata per kata, garis jingga mengikuti"
+      },
+      {
+        "text": "Fitur",
+        "voice": "Katalog sederhana berbeda dari sistem reservasi.",
+        "subtitle": "Katalog sederhana berbeda dari sistem reservasi.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Tampilkan kata per kata, garis jingga mengikuti"
+      },
+      {
+        "text": "Materi",
+        "voice": "Foto dan tulisan yang sudah siap memudahkan pembahasan proyek.",
+        "subtitle": "Foto dan tulisan yang sudah siap memudahkan pembahasan proyek.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Tampilkan kata per kata, garis jingga mengikuti"
+      },
+      {
+        "text": "Kesepakatan",
+        "voice": "Minta estimasi setelah tim memahami kebutuhan Anda.",
+        "subtitle": "Minta estimasi setelah tim memahami kebutuhan Anda.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Tampilkan kata per kata, garis jingga mengikuti"
+      },
+      {
+        "text": "Siapkan daftar fitur untuk konsultasi.",
+        "voice": "Siapkan daftar fitur untuk konsultasi.",
+        "subtitle": "Siapkan daftar fitur untuk konsultasi.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "story-018",
+    "title": "Belum tahu paket yang cocok?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Bisnis lokal",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Belum tahu paket yang cocok?",
+    "body": "Mulai dengan pesan singkat berisi jenis bisnis dan satu tujuan website.",
+    "caption": "Belum tahu paket yang cocok?\n\nMulai dengan pesan singkat berisi jenis bisnis dan satu tujuan website.\n\nKirim pesan ke LiniWeb di bio.",
+    "cta": "Kirim pesan ke LiniWeb di bio.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisLokal",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Latar hero dan panah jingga. Tambahkan stiker tautan WhatsApp. Akhiri dengan ajakan “Kirim pesan ke LiniWeb di bio.”",
+    "template": "consultation",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-18T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-018",
+    "metrics": {}
+  },
+  {
+    "id": "story-019",
+    "title": "Bagian mana yang masih dicatat dua kali?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Digitalisasi bisnis",
+    "stage": "awareness",
+    "audience": "Pemilik UKM",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Bagian mana yang masih dicatat dua kali?",
+    "body": "Pesanan, stok, atau jadwal bisa menjadi titik awal pembahasan sistem berbasis web.",
+    "caption": "Bagian mana yang masih dicatat dua kali?\n\nPesanan, stok, atau jadwal bisa menjadi titik awal pembahasan sistem berbasis web.\n\nBagikan satu kendala.",
+    "cta": "Bagikan satu kendala.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UKM",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Sisakan area kiri bawah untuk kotak pertanyaan. Akhiri dengan ajakan “Bagikan satu kendala.”",
+    "template": "question",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-19T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-019",
+    "metrics": {}
+  },
+  {
+    "id": "carousel-005",
+    "title": "Apa yang dicek tamu sebelum reservasi?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "carousel",
+    "pillar": "Kepercayaan",
+    "stage": "consideration",
+    "audience": "Pengelola villa",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Apa yang dicek tamu sebelum reservasi?",
+    "body": "Bantu tamu menilai apakah tempat Anda sesuai dengan rencana perjalanan mereka.",
+    "caption": "Apa yang dicek tamu sebelum reservasi?\n\nBantu tamu menilai apakah tempat Anda sesuai dengan rencana perjalanan mereka.\n\nSimpan untuk pembaruan halaman kamar.",
+    "cta": "Simpan untuk pembaruan halaman kamar.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteVilla",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Buka dengan apa yang dicek tamu sebelum reservasi?. Beri nomor pada kapasitas kamar, akses dan fasilitas, syarat pemesanan. Tutup dengan panah jingga.",
+    "template": "checklist",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-19T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/carousel/carousel-005",
+    "metrics": {},
+    "slides": [
+      [
+        "Apa yang dicek tamu sebelum reservasi?",
+        "Bantu tamu menilai apakah tempat Anda sesuai dengan rencana perjalanan mereka."
+      ],
+      [
+        "Kapasitas kamar",
+        "Cantumkan jumlah tamu, tipe tempat tidur, dan aturan tambahan."
+      ],
+      [
+        "Akses dan fasilitas",
+        "Jelaskan parkir, akses tangga, dan fasilitas yang benar-benar tersedia."
+      ],
+      [
+        "Syarat pemesanan",
+        "Tampilkan waktu masuk, pembatalan, dan kontak yang aktif."
+      ],
+      [
+        "Baca dari sudut pandang tamu.",
+        "Pilih satu tipe kamar. Bisakah keluarga Anda menilai kecocokannya tanpa menelepon?"
+      ]
+    ]
+  },
+  {
+    "id": "reels-009",
+    "title": "Apa isi layar pertama website jasa?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Inspirasi desain",
+    "stage": "awareness",
+    "audience": "Penyedia jasa profesional",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Apa isi layar pertama website jasa?",
+    "body": "Pengunjung perlu tahu halaman apa yang sedang dibuka. Judul memperkenalkan layanan website untuk bisnis. Teks singkat menyebut landing page, company profile, dan toko online. Tombol konsultasi memberi arah bagi pengunjung yang tertarik.",
+    "caption": "Apa isi layar pertama website jasa?\n\nPengunjung perlu tahu halaman apa yang sedang dibuka. Judul memperkenalkan layanan website untuk bisnis. Teks singkat menyebut landing page, company profile, dan toko online. Tombol konsultasi memberi arah bagi pengunjung yang tertarik.\n\nBuka liniweb.site untuk melihat contohnya.",
+    "cta": "Buka liniweb.site untuk melihat contohnya.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#JasaProfesional",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Gunakan teks besar untuk judul, penjelasan, dan ajakan. Tampilkan beranda LiniWeb dalam bingkai ponsel. Akhiri dengan ajakan yang terbaca.",
+    "template": "scroll",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg",
+      "images/mobile.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-20T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-009",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Apa isi layar pertama website jasa?",
+        "voice": "Mari lihat halaman utama LiniWeb.",
+        "subtitle": "Mari lihat halaman utama LiniWeb.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Pengunjung perlu tahu halaman apa yang sedang dibuka.",
+        "voice": "Pengunjung perlu tahu halaman apa yang sedang dibuka.",
+        "subtitle": "Pengunjung perlu tahu halaman apa yang sedang dibuka.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Judul",
+        "voice": "Judul memperkenalkan layanan website untuk bisnis.",
+        "subtitle": "Judul memperkenalkan layanan website untuk bisnis.",
+        "visual": "site",
+        "duration": 4,
+        "animation": "Bingkai muncul dari bawah, lalu tampilan bergerak perlahan"
+      },
+      {
+        "text": "Penjelasan",
+        "voice": "Teks singkat menyebut landing page, company profile, dan toko online.",
+        "subtitle": "Teks singkat menyebut landing page, company profile, dan toko online.",
+        "visual": "site",
+        "duration": 5,
+        "animation": "Bingkai muncul dari bawah, lalu tampilan bergerak perlahan"
+      },
+      {
+        "text": "Ajakan",
+        "voice": "Tombol konsultasi memberi arah bagi pengunjung yang tertarik.",
+        "subtitle": "Tombol konsultasi memberi arah bagi pengunjung yang tertarik.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Buka liniweb.site untuk melihat contohnya.",
+        "voice": "Buka liniweb.site untuk melihat contohnya.",
+        "subtitle": "Buka liniweb.site untuk melihat contohnya.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ],
+    "image": "images/mobile.jpg"
+  },
+  {
+    "id": "story-020",
+    "title": "Tombol konsultasi mudah terlihat?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Inspirasi desain",
+    "stage": "consideration",
+    "audience": "Penyedia jasa",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Tombol konsultasi mudah terlihat?",
+    "body": "Lihat perbedaan warna tombol dan latar pada halaman utama LiniWeb.",
+    "caption": "Tombol konsultasi mudah terlihat?\n\nLihat perbedaan warna tombol dan latar pada halaman utama LiniWeb.\n\nBandingkan dengan situs Anda.",
+    "cta": "Bandingkan dengan situs Anda.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#JasaProfesional",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Perlihatkan hero LiniWeb tanpa mengganti teksnya. Akhiri dengan ajakan “Bandingkan dengan situs Anda.”",
+    "template": "preview",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-20T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-020",
+    "metrics": {}
+  },
+  {
+    "id": "story-021",
+    "title": "Besok ada perubahan jam buka?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Kepercayaan",
+    "stage": "retention",
+    "audience": "Pemilik restoran",
+    "objective": "Bantu pemilik website menjaga informasi tetap akurat",
+    "hook": "Besok ada perubahan jam buka?",
+    "body": "Perbarui situs dan profil sosial bersama-sama. Cantumkan tanggal berlakunya jadwal khusus.",
+    "caption": "Besok ada perubahan jam buka?\n\nPerbarui situs dan profil sosial bersama-sama. Cantumkan tanggal berlakunya jadwal khusus.\n\nPeriksa informasi cabang.",
+    "cta": "Periksa informasi cabang.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisKuliner",
+      "#DesainWebsite"
+    ],
+    "visual": "Judul kiri atas dan satu benda metalik pada bidang biru muda. Akhiri dengan ajakan “Periksa informasi cabang.”",
+    "template": "tips",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-21T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-021",
+    "metrics": {}
+  },
+  {
+    "id": "feed-007",
+    "title": "Pasien sering salah jadwal?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "feed",
+    "pillar": "Masalah dan solusi",
+    "stage": "awareness",
+    "audience": "Pengelola klinik",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Pasien sering salah jadwal?",
+    "body": "Cantumkan hari praktik dan lokasi tiap dokter dalam satu halaman. Beri tanggal pembaruan agar pasien tahu kapan jadwal terakhir diperiksa.",
+    "caption": "Pasien sering salah jadwal?\n\nCantumkan hari praktik dan lokasi tiap dokter dalam satu halaman. Beri tanggal pembaruan agar pasien tahu kapan jadwal terakhir diperiksa.\n\nCek jadwal minggu ini.",
+    "cta": "Cek jadwal minggu ini.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteKlinik",
+      "#JasaWebsite"
+    ],
+    "visual": "Utamakan pertanyaan, susul contoh hari dan lokasi. Tanpa data pasien.",
+    "template": "solution",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-22T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/feed/feed-007",
+    "metrics": {}
+  },
+  {
+    "id": "story-022",
+    "title": "Siapa yang membaca halaman produk Anda?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Edukasi website",
+    "stage": "awareness",
+    "audience": "Pendiri startup",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Siapa yang membaca halaman produk Anda?",
+    "body": "Pembeli baru perlu pengantar. Pelanggan lama mungkin langsung mencari panduan.",
+    "caption": "Siapa yang membaca halaman produk Anda?\n\nPembeli baru perlu pengantar. Pelanggan lama mungkin langsung mencari panduan.\n\nPilih pembeli baru atau lama.",
+    "cta": "Pilih pembeli baru atau lama.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#StartupIndonesia",
+      "#JasaWebsite"
+    ],
+    "visual": "Kosongkan area kiri bawah untuk stiker polling dua pilihan. Akhiri dengan ajakan “Pilih pembeli baru atau lama.”",
+    "template": "poll",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-22T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-022",
+    "metrics": {}
+  },
+  {
+    "id": "story-023",
+    "title": "Sebelum memilih foto utama",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Di balik layar",
+    "stage": "awareness",
+    "audience": "Pemilik UMKM",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Sebelum memilih foto utama",
+    "body": "Coba potong foto ke bentuk tegak. Pastikan bagian produk yang paling penting tetap terlihat.",
+    "caption": "Sebelum memilih foto utama\n\nCoba potong foto ke bentuk tegak. Pastikan bagian produk yang paling penting tetap terlihat.\n\nUji di layar ponsel.",
+    "cta": "Uji di layar ponsel.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Beri contoh hasil akhir lewat cuplikan situs, uraikan satu langkah persiapan. Akhiri dengan ajakan “Uji di layar ponsel.”",
+    "template": "backstage",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-23T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-023",
+    "metrics": {}
+  },
+  {
+    "id": "carousel-006",
+    "title": "Katalog atau toko online?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "carousel",
+    "pillar": "Edukasi website",
+    "stage": "consideration",
+    "audience": "Pemilik toko online",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Katalog atau toko online?",
+    "body": "Lihat cara tim Anda menerima pesanan sebelum memilih fitur.",
+    "caption": "Katalog atau toko online?\n\nLihat cara tim Anda menerima pesanan sebelum memilih fitur.\n\nBahas alur pesanan dengan LiniWeb.",
+    "cta": "Bahas alur pesanan dengan LiniWeb.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#TokoOnline",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Buka dengan katalog atau toko online?. Beri nomor pada katalog untuk konsultasi, keranjang untuk banyak barang, periksa alur kerja. Tutup dengan panah jingga.",
+    "template": "comparison",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-23T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/carousel/carousel-006",
+    "metrics": {},
+    "slides": [
+      [
+        "Katalog atau toko online?",
+        "Lihat cara tim Anda menerima pesanan sebelum memilih fitur."
+      ],
+      [
+        "Katalog untuk konsultasi",
+        "Tampilkan pilihan dan detail bila pembeli perlu bertanya tentang ukuran khusus."
+      ],
+      [
+        "Keranjang untuk banyak barang",
+        "Bantu pembeli mengecek kembali jumlah dan varian sebelum memesan."
+      ],
+      [
+        "Periksa alur kerja",
+        "Tentukan siapa yang memperbarui stok dan memproses pesanan."
+      ],
+      [
+        "Bagaimana pembeli memesan?",
+        "Mulai dari alur yang paling sering terjadi di toko Anda."
+      ]
+    ]
+  },
+  {
+    "id": "reels-010",
+    "title": "Formulir pertama perlu sepanjang apa?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Kepercayaan",
+    "stage": "consideration",
+    "audience": "Pengelola klinik",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Formulir pertama perlu sepanjang apa?",
+    "body": "Permintaan data medis terlalu dini bisa terasa mengganggu. Tanyakan cabang dan hari kunjungan yang diinginkan. Beri tahu pasien siapa yang akan membalas pertanyaan mereka. Gunakan saluran yang sesuai untuk data sensitif.",
+    "caption": "Formulir pertama perlu sepanjang apa?\n\nPermintaan data medis terlalu dini bisa terasa mengganggu. Tanyakan cabang dan hari kunjungan yang diinginkan. Beri tahu pasien siapa yang akan membalas pertanyaan mereka. Gunakan saluran yang sesuai untuk data sensitif.\n\nTinjau formulir kontak klinik Anda.",
+    "cta": "Tinjau formulir kontak klinik Anda.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteKlinik",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Gunakan teks besar untuk batasi data, jelaskan tujuan, dan jaga privasi. Gerakkan objek metalik sesuai pergantian ide. Akhiri dengan ajakan yang terbaca.",
+    "template": "solution",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-24T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-010",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Formulir pertama perlu sepanjang apa?",
+        "voice": "Calon pasien hanya ingin bertanya soal jadwal.",
+        "subtitle": "Calon pasien hanya ingin bertanya soal jadwal.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Permintaan data medis terlalu dini bisa terasa mengganggu.",
+        "voice": "Permintaan data medis terlalu dini bisa terasa mengganggu.",
+        "subtitle": "Permintaan data medis terlalu dini bisa terasa mengganggu.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Batasi data",
+        "voice": "Tanyakan cabang dan hari kunjungan yang diinginkan.",
+        "subtitle": "Tanyakan cabang dan hari kunjungan yang diinginkan.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Jelaskan tujuan",
+        "voice": "Beri tahu pasien siapa yang akan membalas pertanyaan mereka.",
+        "subtitle": "Beri tahu pasien siapa yang akan membalas pertanyaan mereka.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Jaga privasi",
+        "voice": "Gunakan saluran yang sesuai untuk data sensitif.",
+        "subtitle": "Gunakan saluran yang sesuai untuk data sensitif.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Tinjau formulir kontak klinik Anda.",
+        "voice": "Tinjau formulir kontak klinik Anda.",
+        "subtitle": "Tinjau formulir kontak klinik Anda.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "story-024",
+    "title": "Pembeli memilih beberapa barang sekaligus?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Pemilik toko online",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Pembeli memilih beberapa barang sekaligus?",
+    "body": "Katalog, keranjang, dan checkout lewat formulir atau WhatsApp tersedia dalam paket E-Commerce LiniWeb.",
+    "caption": "Pembeli memilih beberapa barang sekaligus?\n\nKatalog, keranjang, dan checkout lewat formulir atau WhatsApp tersedia dalam paket E-Commerce LiniWeb.\n\nTanyakan fitur lewat WhatsApp.",
+    "cta": "Tanyakan fitur lewat WhatsApp.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#TokoOnline",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Latar gelap dengan sorotan layanan. Tambahkan tautan WhatsApp. Akhiri dengan ajakan “Tanyakan fitur lewat WhatsApp.”",
+    "template": "promotion",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-24T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-024",
+    "metrics": {}
+  },
+  {
+    "id": "story-025",
+    "title": "Bisa menambahkan sistem reservasi?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Tanya jawab",
+    "stage": "consideration",
+    "audience": "Pengelola villa",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Bisa menambahkan sistem reservasi?",
+    "body": "Reservasi termasuk contoh fitur website custom. Jelaskan dulu cara tim menerima dan memeriksa pesanan.",
+    "caption": "Bisa menambahkan sistem reservasi?\n\nReservasi termasuk contoh fitur website custom. Jelaskan dulu cara tim menerima dan memeriksa pesanan.\n\nBahas kebutuhan reservasi.",
+    "cta": "Bahas kebutuhan reservasi.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteVilla",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Pertanyaan utama di atas jawaban singkat pada bidang lilac. Akhiri dengan ajakan “Bahas kebutuhan reservasi.”",
+    "template": "faq",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-25T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-025",
+    "metrics": {}
+  },
+  {
+    "id": "reels-011",
+    "title": "Siapa yang memperbarui website?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Proses pengembangan",
+    "stage": "retention",
+    "audience": "Pemilik UKM",
+    "objective": "Bantu pemilik website menjaga informasi tetap akurat",
+    "hook": "Siapa yang memperbarui website?",
+    "body": "Informasi lama mudah terlewat jika tanggung jawabnya tidak jelas. Pilih penanggung jawab untuk setiap kelompok informasi. Simpan tanggal pemeriksaan dan bagian yang diperbarui. Buka lagi halaman publik dari ponsel sesudah perubahan.",
+    "caption": "Siapa yang memperbarui website?\n\nInformasi lama mudah terlewat jika tanggung jawabnya tidak jelas. Pilih penanggung jawab untuk setiap kelompok informasi. Simpan tanggal pemeriksaan dan bagian yang diperbarui. Buka lagi halaman publik dari ponsel sesudah perubahan.\n\nJadwalkan pemeriksaan berikutnya.",
+    "cta": "Jadwalkan pemeriksaan berikutnya.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UKM",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Gunakan teks besar untuk tetapkan pemilik, catat perubahan, dan cek dari luar. Gerakkan objek metalik sesuai pergantian ide. Akhiri dengan ajakan yang terbaca.",
+    "template": "education",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-25T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-011",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Siapa yang memperbarui website?",
+        "voice": "Sesudah halaman terbit, harga dan jadwal bisa berubah.",
+        "subtitle": "Sesudah halaman terbit, harga dan jadwal bisa berubah.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Informasi lama mudah terlewat jika tanggung jawabnya tidak jelas.",
+        "voice": "Informasi lama mudah terlewat jika tanggung jawabnya tidak jelas.",
+        "subtitle": "Informasi lama mudah terlewat jika tanggung jawabnya tidak jelas.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Tetapkan pemilik",
+        "voice": "Pilih penanggung jawab untuk setiap kelompok informasi.",
+        "subtitle": "Pilih penanggung jawab untuk setiap kelompok informasi.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Catat perubahan",
+        "voice": "Simpan tanggal pemeriksaan dan bagian yang diperbarui.",
+        "subtitle": "Simpan tanggal pemeriksaan dan bagian yang diperbarui.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Cek dari luar",
+        "voice": "Buka lagi halaman publik dari ponsel sesudah perubahan.",
+        "subtitle": "Buka lagi halaman publik dari ponsel sesudah perubahan.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Jadwalkan pemeriksaan berikutnya.",
+        "voice": "Jadwalkan pemeriksaan berikutnya.",
+        "subtitle": "Jadwalkan pemeriksaan berikutnya.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "carousel-007",
+    "title": "Bayangkan malam sebelum pendaftaran ditutup",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "carousel",
+    "pillar": "Di balik layar",
+    "stage": "awareness",
+    "audience": "Lembaga pendidikan",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Bayangkan malam sebelum pendaftaran ditutup",
+    "body": "Seorang orang tua baru sempat membuka situs sekolah setelah bekerja. Apa yang perlu ia lihat dulu?",
+    "caption": "Bayangkan malam sebelum pendaftaran ditutup\n\nSeorang orang tua baru sempat membuka situs sekolah setelah bekerja. Apa yang perlu ia lihat dulu?\n\nBagikan kepada tim penerimaan.",
+    "cta": "Bagikan kepada tim penerimaan.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteSekolah",
+      "#DesainWebsite"
+    ],
+    "visual": "Buka dengan bayangkan malam sebelum pendaftaran ditutup. Beri nomor pada langkah pertama, saat menyiapkan berkas, ketika ada kendala. Tutup dengan panah jingga.",
+    "template": "narrative",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-26T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/carousel/carousel-007",
+    "metrics": {},
+    "slides": [
+      [
+        "Bayangkan malam sebelum pendaftaran ditutup",
+        "Seorang orang tua baru sempat membuka situs sekolah setelah bekerja. Apa yang perlu ia lihat dulu?"
+      ],
+      [
+        "Langkah pertama",
+        "Letakkan tanggal dan persyaratan di awal halaman penerimaan."
+      ],
+      [
+        "Saat menyiapkan berkas",
+        "Urutkan dokumen wajib dan tambahan agar mudah diperiksa."
+      ],
+      [
+        "Ketika ada kendala",
+        "Tambahkan kontak panitia serta waktu layanan yang benar."
+      ],
+      [
+        "Bisakah orang tua mendaftar malam ini?",
+        "Uji alurnya dari ponsel sebelum informasi disebarkan."
+      ]
+    ]
+  },
+  {
+    "id": "story-026",
+    "title": "Masih ada brosur tahun lalu?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Kepercayaan",
+    "stage": "retention",
+    "audience": "Lembaga pendidikan",
+    "objective": "Bantu pemilik website menjaga informasi tetap akurat",
+    "hook": "Masih ada brosur tahun lalu?",
+    "body": "Tandai arsip dengan tahun ajaran. Arahkan pengunjung ke informasi pendaftaran terbaru.",
+    "caption": "Masih ada brosur tahun lalu?\n\nTandai arsip dengan tahun ajaran. Arahkan pengunjung ke informasi pendaftaran terbaru.\n\nPeriksa tautan unduhan.",
+    "cta": "Periksa tautan unduhan.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#WebsiteSekolah",
+      "#DesainWebsite"
+    ],
+    "visual": "Judul kiri atas dan satu benda metalik pada bidang biru muda. Akhiri dengan ajakan “Periksa tautan unduhan.”",
+    "template": "tips",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-26T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-026",
+    "metrics": {}
+  },
+  {
+    "id": "story-027",
+    "title": "Sudah punya contoh proyek yang boleh tayang?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Proses pengembangan",
+    "stage": "awareness",
+    "audience": "Penyedia jasa",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Sudah punya contoh proyek yang boleh tayang?",
+    "body": "Pilih satu karya yang sudah mendapat izin. Catat bagian yang Anda kerjakan.",
+    "caption": "Sudah punya contoh proyek yang boleh tayang?\n\nPilih satu karya yang sudah mendapat izin. Catat bagian yang Anda kerjakan.\n\nTulis jenis karyanya.",
+    "cta": "Tulis jenis karyanya.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#JasaProfesional",
+      "#JasaWebsite"
+    ],
+    "visual": "Sisakan area kiri bawah untuk kotak pertanyaan. Akhiri dengan ajakan “Tulis jenis karyanya.”",
+    "template": "question",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-27T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-027",
+    "metrics": {}
+  },
+  {
+    "id": "feed-008",
+    "title": "Saat calon klien meminta profil usaha",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "feed",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Penyedia jasa profesional",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Saat calon klien meminta profil usaha",
+    "body": "Kirim tautan berisi keahlian, contoh pekerjaan, dan cara menghubungi tim. Perbarui isinya saat ada karya baru.",
+    "caption": "Saat calon klien meminta profil usaha\n\nKirim tautan berisi keahlian, contoh pekerjaan, dan cara menghubungi tim. Perbarui isinya saat ada karya baru.\n\nBahas company profile lewat WhatsApp.",
+    "cta": "Bahas company profile lewat WhatsApp.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#JasaProfesional",
+      "#JasaWebsite"
+    ],
+    "visual": "Gunakan poster gelap dan ajakan jingga dengan contoh isi profil.",
+    "template": "promotion",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-27T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/feed/feed-008",
+    "metrics": {}
+  },
+  {
+    "id": "story-028",
+    "title": "Ke mana pengunjung pergi setelah membaca?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Tips konversi",
+    "stage": "consideration",
+    "audience": "Bisnis lokal",
+    "objective": "Dorong simpan dan kunjungan profil",
+    "hook": "Ke mana pengunjung pergi setelah membaca?",
+    "body": "Susuri beranda LiniWeb sampai tombol konsultasi. Cek langkah yang dibutuhkan di situs Anda.",
+    "caption": "Ke mana pengunjung pergi setelah membaca?\n\nSusuri beranda LiniWeb sampai tombol konsultasi. Cek langkah yang dibutuhkan di situs Anda.\n\nBuka tautan di bio.",
+    "cta": "Buka tautan di bio.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#BisnisLokal",
+      "#BisnisIndonesia"
+    ],
+    "visual": "Perlihatkan hero LiniWeb tanpa mengganti teksnya. Akhiri dengan ajakan “Buka tautan di bio.”",
+    "template": "preview",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-28T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-028",
+    "metrics": {}
+  },
+  {
+    "id": "story-029",
+    "title": "Apa prioritas website bulan depan?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Digitalisasi bisnis",
+    "stage": "awareness",
+    "audience": "Pemilik UKM",
+    "objective": "Kenalkan masalah dan dorong jangkauan relevan",
+    "hook": "Apa prioritas website bulan depan?",
+    "body": "Fokus pada satu perbaikan yang paling sering diminta pelanggan.",
+    "caption": "Apa prioritas website bulan depan?\n\nFokus pada satu perbaikan yang paling sering diminta pelanggan.\n\nPilih katalog atau kontak.",
+    "cta": "Pilih katalog atau kontak.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UKM",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Kosongkan area kiri bawah untuk stiker polling dua pilihan. Akhiri dengan ajakan “Pilih katalog atau kontak.”",
+    "template": "poll",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-29T09:00:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-029",
+    "metrics": {}
+  },
+  {
+    "id": "reels-012",
+    "title": "Pesanan mulai sulit dilacak?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "reels",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Pemilik toko online",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Pesanan mulai sulit dilacak?",
+    "body": "Di tahap mana tim harus menyalin data berulang kali? Catat cara memilih varian dan jumlah barang. Tentukan kapan stok perlu diperbarui dan siapa yang memeriksanya. Bawa contoh proses ini saat membahas fitur toko online.",
+    "caption": "Pesanan mulai sulit dilacak?\n\nDi tahap mana tim harus menyalin data berulang kali? Catat cara memilih varian dan jumlah barang. Tentukan kapan stok perlu diperbarui dan siapa yang memeriksanya. Bawa contoh proses ini saat membahas fitur toko online.\n\nKonsultasikan toko Anda melalui WhatsApp.",
+    "cta": "Konsultasikan toko Anda melalui WhatsApp.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#TokoOnline",
+      "#WebsiteProfesional"
+    ],
+    "visual": "Gunakan teks besar untuk daftar produk, pengelolaan stok, dan alur pesanan. Gerakkan objek metalik sesuai pergantian ide. Akhiri dengan ajakan yang terbaca.",
+    "template": "promotion",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-29T19:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/reels/reels-012",
+    "metrics": {},
+    "duration": 25,
+    "scenes": [
+      {
+        "text": "Pesanan mulai sulit dilacak?",
+        "voice": "Coba petakan perjalanan satu pesanan hari ini.",
+        "subtitle": "Coba petakan perjalanan satu pesanan hari ini.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Putar objek metalik dan tampilkan judul per kata"
+      },
+      {
+        "text": "Di tahap mana tim harus menyalin data berulang kali?",
+        "voice": "Di tahap mana tim harus menyalin data berulang kali?",
+        "subtitle": "Di tahap mana tim harus menyalin data berulang kali?",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Garis jingga tumbuh di bawah pertanyaan"
+      },
+      {
+        "text": "Daftar produk",
+        "voice": "Catat cara memilih varian dan jumlah barang.",
+        "subtitle": "Catat cara memilih varian dan jumlah barang.",
+        "visual": "form",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Pengelolaan stok",
+        "voice": "Tentukan kapan stok perlu diperbarui dan siapa yang memeriksanya.",
+        "subtitle": "Tentukan kapan stok perlu diperbarui dan siapa yang memeriksanya.",
+        "visual": "form",
+        "duration": 5,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Alur pesanan",
+        "voice": "Bawa contoh proses ini saat membahas fitur toko online.",
+        "subtitle": "Bawa contoh proses ini saat membahas fitur toko online.",
+        "visual": "type",
+        "duration": 4,
+        "animation": "Sorot langkah aktif pada urutan tiga langkah"
+      },
+      {
+        "text": "Konsultasikan toko Anda melalui WhatsApp.",
+        "voice": "Konsultasikan toko Anda melalui WhatsApp.",
+        "subtitle": "Konsultasikan toko Anda melalui WhatsApp.",
+        "visual": "cta",
+        "duration": 4,
+        "animation": "Tampilkan ajakan dan tahan logo sampai akhir"
+      }
+    ]
+  },
+  {
+    "id": "carousel-008",
+    "title": "Punya rencana website tapi belum tahu biayanya?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "carousel",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Pemilik UKM",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Punya rencana website tapi belum tahu biayanya?",
+    "body": "Siapkan tiga informasi agar pembahasan kebutuhan lebih terarah.",
+    "caption": "Punya rencana website tapi belum tahu biayanya?\n\nSiapkan tiga informasi agar pembahasan kebutuhan lebih terarah.\n\nKirim ringkasan lewat WhatsApp di bio.",
+    "cta": "Kirim ringkasan lewat WhatsApp di bio.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UKM",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Buka dengan punya rencana website tapi belum tahu biayanya?. Beri nomor pada jelaskan usaha, pilih tujuan, urutkan fitur. Tutup dengan panah jingga.",
+    "template": "conversion",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-30T12:15:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/carousel/carousel-008",
+    "metrics": {},
+    "slides": [
+      [
+        "Punya rencana website tapi belum tahu biayanya?",
+        "Siapkan tiga informasi agar pembahasan kebutuhan lebih terarah."
+      ],
+      [
+        "Jelaskan usaha",
+        "Sebutkan produk utama dan siapa yang biasanya membeli."
+      ],
+      [
+        "Pilih tujuan",
+        "Tulis satu tindakan yang ingin dilakukan pengunjung setelah membaca."
+      ],
+      [
+        "Urutkan fitur",
+        "Pisahkan fungsi yang wajib ada dari yang bisa menyusul."
+      ],
+      [
+        "Mari bahas rencana Anda.",
+        "Tuliskan jenis usaha, tujuan website, dan fitur terpenting dalam tiga kalimat."
+      ]
+    ]
+  },
+  {
+    "id": "story-030",
+    "title": "Siap membahas website pertama Anda?",
+    "campaign": "Januari 2027",
+    "platform": "Instagram",
+    "format": "story",
+    "pillar": "Promosi layanan",
+    "stage": "conversion",
+    "audience": "Pemilik UMKM",
+    "objective": "Dapatkan konsultasi WhatsApp dengan kebutuhan jelas",
+    "hook": "Siap membahas website pertama Anda?",
+    "body": "Kirim jenis usaha, layanan utama, dan hal yang ingin dipermudah untuk pelanggan.",
+    "caption": "Siap membahas website pertama Anda?\n\nKirim jenis usaha, layanan utama, dan hal yang ingin dipermudah untuk pelanggan.\n\nKonsultasi WhatsApp di bio.",
+    "cta": "Konsultasi WhatsApp di bio.",
+    "hashtags": [
+      "#LiniWeb",
+      "#WebsiteBisnis",
+      "#UMKM",
+      "#WebsiteUMKM"
+    ],
+    "visual": "Latar hero dan panah jingga. Tambahkan stiker tautan WhatsApp. Akhiri dengan ajakan “Konsultasi WhatsApp di bio.”",
+    "template": "consultation",
+    "assets": [
+      "logos/navigation.svg",
+      "fonts/manrope.woff2",
+      "images/gradient.jpg",
+      "images/form1.webp",
+      "images/form2.webp",
+      "images/form3.webp",
+      "images/liniweb.jpg"
+    ],
+    "sources": [
+      "https://www.liniweb.site/id"
+    ],
+    "publishAt": "2027-01-30T16:30:00+07:00",
+    "approval": "draft",
+    "renderStatus": "pending",
+    "outputPath": "output/story/story-030",
+    "metrics": {}
+  }
+]

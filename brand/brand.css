@@ -1,0 +1,14 @@
+:root {
+  --ink: #090B1A;
+  --blue: #123BEB;
+  --navy: #132261;
+  --brand: #FD6932;
+  --paper: #FDF6E4;
+  --white: #FEFEFE;
+  --ice: #D9F5FF;
+  --cyan: #70E4FF;
+  --font: Plus Jakarta Sans, sans-serif;
+  --display: Anton, sans-serif;
+}
+@font-face{font-family:"Plus Jakarta Sans";src:url(assets/fonts/plusjakartasans.ttf);font-weight:200 800}
+@font-face{font-family:Anton;src:url(assets/fonts/anton.ttf);font-weight:400}
